@@ -3,22 +3,22 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>BY MARY — Dashboard</title>
+<title>Mary bymary | Flagship Phone Rental</title>
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
 body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;background:#f9f9f9;color:#111;min-height:100vh}
 .container{max-width:1300px;margin:0 auto;padding:16px}
 .topbar{display:flex;justify-content:space-between;align-items:center;margin-bottom:16px;flex-wrap:wrap;gap:8px;background:#fff;padding:14px 18px;border-radius:12px;border:1px solid #eee}
-.brand{font-size:20px;font-weight:700;color:#C41E6C}
+.brand{font-size:20px;font-weight:700;color:#111111}
 .brand-sub{font-size:11px;color:#888;margin-top:1px}
 .tpr{display:flex;gap:6px;flex-wrap:wrap;align-items:center}
 .btn{padding:7px 13px;font-size:12px;border:1px solid #ddd;background:#fff;border-radius:8px;cursor:pointer;color:#333;display:inline-flex;align-items:center;gap:5px;white-space:nowrap;font-family:inherit}
 .btn:hover{background:#f5f5f5}
-.bp{border-color:#C41E6C;color:#C41E6C}.bg{border-color:#3B6D11;color:#3B6D11}.bb{border-color:#185FA5;color:#185FA5}
+.bp{border-color:#111;color:#111}.bg{border-color:#111;color:#111}.bb{border-color:#111;color:#111}
 .save-ind{font-size:11px;color:#888;display:inline-flex;align-items:center;gap:4px}
 .tabs{display:flex;border-bottom:2px solid #eee;margin-bottom:16px;overflow-x:auto;background:#fff;padding:0 18px;border-radius:12px 12px 0 0;border:1px solid #eee;border-bottom:none}
 .tab{padding:12px 16px;font-size:13px;border:none;background:none;cursor:pointer;color:#888;border-bottom:2px solid transparent;white-space:nowrap;font-family:inherit;margin-bottom:-2px}
-.tab.on{color:#C41E6C;border-bottom-color:#C41E6C;font-weight:600}
+.tab.on{color:#111111;border-bottom-color:#111;font-weight:600}
 .page-wrap{background:#fff;border:1px solid #eee;border-radius:0 0 12px 12px;padding:16px}
 .stats{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-bottom:16px}
 @media(max-width:600px){.stats{grid-template-columns:repeat(2,1fr)}}
@@ -26,7 +26,7 @@ body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;backgrou
 .sl{font-size:10px;color:#888;text-transform:uppercase;letter-spacing:.05em;margin-bottom:4px}
 .sv{font-size:22px;font-weight:700;color:#111}
 .ss{font-size:10px;color:#888;margin-top:2px}
-.alert{background:#fff8e1;border:1px solid #ffe082;border-radius:8px;padding:10px 14px;font-size:12px;color:#795548;margin-bottom:14px;display:none}
+.alert{background:#fff8e1;border:1px solid #ffe082;border-radius:8px;padding:10px 14px;font-size:12px;color:#555555;margin-bottom:14px;display:none}
 .fbar{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:14px}
 .fb{padding:5px 12px;font-size:12px;border:1px solid #ddd;background:#fff;border-radius:20px;cursor:pointer;color:#888;font-family:inherit}
 .fb.on{background:#111;color:#fff;border-color:#111}
@@ -37,15 +37,15 @@ td{padding:9px 10px;border-bottom:1px solid #f5f5f5;vertical-align:middle;color:
 tr:last-child td{border-bottom:none}
 tr:hover td{background:#fafafa}
 .badge{display:inline-block;padding:3px 9px;border-radius:20px;font-size:10.5px;font-weight:600;white-space:nowrap}
-.bw{background:#ede7f6;color:#4527a0}.bg2{background:#e8f5e9;color:#2e7d32}
-.bb2{background:#e3f2fd;color:#1565c0}.bf{background:#fff3e0;color:#e65100}.bd{background:#f5f5f5;color:#555}
+.bw{background:#f0f0f0;color:#333333}.bg2{background:#efefef;color:#333333}
+.bb2{background:#e8e8e8;color:#333333}.bf{background:#f0f0f0;color:#555555}.bd{background:#f5f5f5;color:#555}
 .ab{padding:4px 9px;font-size:11px;border:1px solid #ddd;background:#fff;border-radius:6px;cursor:pointer;color:#555;white-space:nowrap;font-family:inherit}
 .ab:hover{background:#f5f5f5}
-.ab-g{border-color:#3B6D11;color:#3B6D11}.ab-b{border-color:#185FA5;color:#185FA5}
-.ab-f{border-color:#854F0B;color:#854F0B}.ab-p{border-color:#C41E6C;color:#C41E6C}
-.mp{color:#185FA5;font-weight:600}.md{color:#C41E6C;font-weight:600}
+.ab-g{border-color:#111;color:#111}.ab-b{border-color:#111;color:#111}
+.ab-f{border-color:#555555;color:#555555}.ab-p{border-color:#111;color:#111}
+.mp{color:#111111;font-weight:600}.md{color:#111111;font-weight:600}
 .oid{font-family:monospace;font-size:10px;color:#aaa}
-.dot{display:inline-block;width:6px;height:6px;border-radius:50%;background:#C41E6C;margin-right:3px;vertical-align:middle}
+.dot{display:inline-block;width:6px;height:6px;border-radius:50%;background:#111111;margin-right:3px;vertical-align:middle}
 .page{display:none}.page.on{display:block}
 .no-data{text-align:center;padding:2rem;color:#aaa;font-size:13px}
 /* POS */
@@ -53,27 +53,27 @@ tr:hover td{background:#fafafa}
 @media(max-width:800px){.pos-wrap{grid-template-columns:1fr}}
 .pos-search{width:100%;padding:9px 14px;font-size:13px;border:1px solid #ddd;border-radius:8px;background:#fff;color:#111;margin-bottom:12px;font-family:inherit}
 .pos-card{background:#fff;border:1px solid #eee;border-radius:10px;padding:12px 14px;margin-bottom:8px;cursor:pointer;transition:border-color .15s}
-.pos-card:hover{border-color:#C41E6C}
-.pos-card.sel{border-color:#C41E6C;border-width:2px;background:#fff8fb}
+.pos-card:hover{border-color:#111111}
+.pos-card.sel{border-color:#111111;border-width:2px;background:#fafafa}
 .receipt{background:#fff;border:1px solid #eee;border-radius:12px;padding:16px;position:sticky;top:20px}
-.r-brand{text-align:center;font-size:22px;font-weight:700;color:#C41E6C}
+.r-brand{text-align:center;font-size:22px;font-weight:700;color:#111111}
 .r-sub{text-align:center;font-size:11px;color:#aaa;margin-top:2px}
 .r-divider{border:none;border-top:1px dashed #ddd;margin:10px 0}
 .r-row{display:flex;justify-content:space-between;font-size:12px;padding:4px 0}
 .r-row label{color:#888}
 .r-row span{font-weight:500;text-align:right;max-width:60%}
-.r-total{display:flex;justify-content:space-between;font-size:17px;font-weight:700;padding:10px 0;border-top:2px solid #C41E6C;margin-top:6px;color:#C41E6C}
+.r-total{display:flex;justify-content:space-between;font-size:17px;font-weight:700;padding:10px 0;border-top:2px solid #111;margin-top:6px;color:#111111}
 .field{margin-bottom:10px}
 .field label{display:block;font-size:11px;color:#888;margin-bottom:3px;font-weight:500}
 .field input,.field select{width:100%;padding:8px 11px;font-size:13px;border:1px solid #ddd;border-radius:7px;background:#fff;color:#111;font-family:inherit}
-.field input:focus,.field select:focus{outline:none;border-color:#C41E6C}
+.field input:focus,.field select:focus{outline:none;border-color:#111111}
 .grid2{display:grid;grid-template-columns:1fr 1fr;gap:10px}
 /* Upload */
 .upzone{border:2px dashed #ddd;border-radius:12px;padding:2rem 1rem;text-align:center;position:relative;margin-bottom:14px;background:#fafafa;cursor:pointer;transition:all .15s}
-.upzone:hover{border-color:#C41E6C;background:#fff8fb}
+.upzone:hover{border-color:#111111;background:#fafafa}
 .upzone input{position:absolute;inset:0;opacity:0;cursor:pointer;width:100%;height:100%}
 .log{padding:10px 14px;border-radius:8px;font-size:12px;margin-bottom:12px;display:none}
-.log.ok{background:#e8f5e9;color:#2e7d32}.log.err{background:#ffebee;color:#c62828}
+.log.ok{background:#efefef;color:#333333}.log.err{background:#ffebee;color:#333333}
 .info-box{background:#f8f8f8;border-radius:10px;padding:14px 16px}
 /* Summary */
 .sc{background:#fff;border:1px solid #eee;border-radius:12px;padding:14px 16px;margin-bottom:12px}
@@ -87,25 +87,25 @@ tr:hover td{background:#fafafa}
 .modal-ov.on{display:flex}
 .modal{background:#fff;border-radius:16px;padding:20px;width:92%;max-width:500px;max-height:90vh;overflow-y:auto;box-shadow:0 20px 60px rgba(0,0,0,.2)}
 /* Login */
-#login-screen{display:flex;position:fixed;inset:0;background:linear-gradient(135deg,#fff0f7 0%,#f9f9f9 100%);z-index:2000;align-items:center;justify-content:center}
-.login-box{background:#fff;border-radius:20px;padding:36px 32px;width:92%;max-width:380px;box-shadow:0 24px 64px rgba(196,30,108,.12);border:1px solid #f5d0e4}
-.login-logo{text-align:center;font-size:32px;font-weight:700;color:#C41E6C;margin-bottom:4px}
+#login-screen{display:flex;position:fixed;inset:0;background:linear-gradient(135deg,#f5f5f5 0%,#ffffff 100%);z-index:2000;align-items:center;justify-content:center}
+.login-box{background:#fff;border-radius:20px;padding:36px 32px;width:92%;max-width:380px;box-shadow:0 24px 64px rgba(0,0,0,0.08);border:1px solid #e0e0e0}
+.login-logo{text-align:center;font-size:32px;font-weight:700;color:#111111;margin-bottom:4px}
 .login-sub{text-align:center;font-size:12px;color:#aaa;margin-bottom:28px}
-.login-err{background:#ffebee;color:#c62828;font-size:12px;padding:8px 12px;border-radius:8px;margin-bottom:12px;display:none}
+.login-err{background:#ffebee;color:#333333;font-size:12px;padding:8px 12px;border-radius:8px;margin-bottom:12px;display:none}
 .eye-btn{position:absolute;right:10px;top:50%;transform:translateY(-50%);background:none;border:none;cursor:pointer;color:#aaa;font-size:16px;padding:0 4px}
 .pw-wrap{position:relative}
 /* Danger zone */
 .danger-box{background:#fff5f5;border:1px solid #ffcdd2;border-radius:12px;padding:16px;margin-top:16px}
-.danger-box h4{font-size:12px;font-weight:600;color:#c62828;margin-bottom:12px;text-transform:uppercase;letter-spacing:.05em}
-.btn-del{background:#fff;border:1px solid #ef9a9a;color:#c62828;padding:7px 14px;font-size:12px;border-radius:8px;cursor:pointer;font-family:inherit;display:inline-flex;align-items:center;gap:5px}
+.danger-box h4{font-size:12px;font-weight:600;color:#333333;margin-bottom:12px;text-transform:uppercase;letter-spacing:.05em}
+.btn-del{background:#fff;border:1px solid #ef9a9a;color:#333333;padding:7px 14px;font-size:12px;border-radius:8px;cursor:pointer;font-family:inherit;display:inline-flex;align-items:center;gap:5px}
 .btn-del:hover{background:#ffebee}
 </style>
 </head>
 <body>
 <div id="login-screen">
   <div class="login-box">
-    <div class="login-logo">BY MARY</div>
-    <div class="login-sub">Phone Rental Dashboard · กรุณา Login เพื่อเข้าใช้งาน</div>
+    <div class="login-logo">Mary bymary</div>
+    <div class="login-sub">Flagship Phone Rental · กรุณา Login เพื่อเข้าใช้งาน</div>
     <div class="login-err" id="login-err"></div>
     <div class="field">
       <label style="font-size:11px;color:#888;font-weight:500">Username</label>
@@ -122,19 +122,19 @@ tr:hover td{background:#fafafa}
         <button class="eye-btn" onclick="togglePw('l-pass',this)" tabindex="-1">&#128065;</button>
       </div>
     </div>
-    <button onclick="doLogin()" style="width:100%;margin-top:18px;padding:12px;background:#C41E6C;color:#fff;border:none;border-radius:10px;font-size:15px;font-weight:600;cursor:pointer;font-family:inherit">เข้าสู่ระบบ</button>
-    <div style="text-align:center;margin-top:14px;font-size:11px;color:#bbb">BY MARY · Phone Rental for Concert &amp; Events</div>
+    <button onclick="doLogin()" style="width:100%;margin-top:18px;padding:12px;background:#111;color:#fff;border:none;border-radius:10px;font-size:15px;font-weight:600;cursor:pointer;font-family:inherit">เข้าสู่ระบบ</button>
+    <div style="text-align:center;margin-top:14px;font-size:11px;color:#bbb">Mary bymary · Flagship Phone Rental</div>
   </div>
 </div>
 
 <div class="container" id="main-app" style="display:none">
 <div class="topbar">
   <div>
-    <div class="brand">BY MARY</div>
-    <div class="brand-sub" id="today-lbl"></div>
+    <div class="brand">Mary bymary</div>
+    <div class="brand-sub">Flagship Phone Rental</div><div class="brand-sub" id="today-lbl"></div>
   </div>
   <div class="tpr">
-    <span class="save-ind"><svg width="8" height="8"><circle cx="4" cy="4" r="3" id="sdot" fill="#3B6D11"/></svg><span id="stxt">บันทึกแล้ว</span></span>
+    <span class="save-ind"><svg width="8" height="8"><circle cx="4" cy="4" r="3" id="sdot" fill="#111111"/></svg><span id="stxt">บันทึกแล้ว</span></span>
     <button class="btn bp" onclick="document.getElementById('xl-inp').click()">&#11014; นำเข้า Form</button>
     <input type="file" id="xl-inp" accept=".xlsx,.xls,.csv" style="display:none" onchange="handleFile(this)">
     <button class="btn bg" onclick="saveData()">&#128190; บันทึก</button>
@@ -180,8 +180,8 @@ tr:hover td{background:#fafafa}
     </div>
     <div>
       <div class="receipt">
-        <div class="r-brand">BY MARY</div>
-        <div class="r-sub">Phone Rental for Concert &amp; Events</div>
+        <div class="r-brand">Mary bymary</div>
+        <div class="r-sub">Flagship Phone Rental</div>
         <div class="r-sub" id="r-no" style="margin-top:4px;color:#bbb">เลือกออร์เดอร์จากรายการ</div>
         <div id="r-body"></div>
         <div id="r-inputs" style="display:none;margin-top:12px">
@@ -275,7 +275,7 @@ tr:hover td{background:#fafafa}
 <!-- DANGER MODAL -->
 <div class="modal-ov" id="danger-modal" onclick="if(event.target===this)closeDangerModal()">
   <div class="modal" style="max-width:420px" onclick="event.stopPropagation()">
-    <div style="font-size:16px;font-weight:700;margin-bottom:4px;color:#c62828">&#9888; จัดการข้อมูล</div>
+    <div style="font-size:16px;font-weight:700;margin-bottom:4px;color:#333333">&#9888; จัดการข้อมูล</div>
     <div style="font-size:12px;color:#aaa;margin-bottom:18px">ต้องใช้รหัส Admin เพื่อดำเนินการค่ะ</div>
 
     <div class="field">
@@ -286,7 +286,7 @@ tr:hover td{background:#fafafa}
         <button class="eye-btn" onclick="togglePw('d-pin',this)" tabindex="-1">&#128065;</button>
       </div>
     </div>
-    <div id="danger-err" style="color:#c62828;font-size:12px;margin-bottom:10px;display:none"></div>
+    <div id="danger-err" style="color:#333333;font-size:12px;margin-bottom:10px;display:none"></div>
 
     <div class="danger-box">
       <h4>&#128465; ลบรายการ</h4>
@@ -299,14 +299,14 @@ tr:hover td{background:#fafafa}
       </div>
       <div style="display:flex;gap:8px;flex-wrap:wrap">
         <button class="btn-del" onclick="deleteOne()">&#128465; ลบรายการที่เลือก</button>
-        <button class="btn-del" onclick="deleteAll()" style="border-color:#c62828;background:#fff5f5">&#9888; ลบข้อมูลทั้งหมด</button>
+        <button class="btn-del" onclick="deleteAll()" style="border-color:#333333;background:#fff5f5">&#9888; ลบข้อมูลทั้งหมด</button>
       </div>
     </div>
 
     <div class="danger-box" style="margin-top:12px">
       <h4>&#128260; Reset ข้อมูล</h4>
       <div style="font-size:12px;color:#555;margin-bottom:10px">ล้างข้อมูลทั้งหมดและเริ่มใหม่ (ไม่สามารถกู้คืนได้)</div>
-      <button class="btn-del" onclick="resetAll()" style="border-color:#c62828;background:#fff5f5">&#128260; Reset ข้อมูลทั้งหมด</button>
+      <button class="btn-del" onclick="resetAll()" style="border-color:#333333;background:#fff5f5">&#128260; Reset ข้อมูลทั้งหมด</button>
     </div>
 
     <div style="display:flex;justify-content:flex-end;margin-top:16px">
@@ -410,8 +410,14 @@ var today=new Date().toISOString().split('T')[0];
 var orders=[],filt='all',selId=null;
 
 function init(){
-
-function load(){
+load();
+document.getElementById('today-lbl').textContent=new Date().toLocaleDateString('th-TH',{weekday:'long',year:'numeric',month:'long',day:'numeric'});
+var dz=document.getElementById('dz');
+dz.addEventListener('dragover',function(e){e.preventDefault();dz.style.borderColor='#111111';});
+dz.addEventListener('dragleave',function(){dz.style.borderColor='#ddd';});
+dz.addEventListener('drop',function(e){e.preventDefault();dz.style.borderColor='#ddd';var f=e.dataTransfer.files[0];if(f)handleFile({files:[f]});});
+render();
+} // end init()
   try{var s=localStorage.getItem(SK);if(s){var p=JSON.parse(s);if(p&&p.length){orders=p;return;}}}catch(e){}
   orders=[
     {id:'BM001',name:'มินนี่ รักเพลง',nick:'มิน',phone:'0812341001',idcard:'',device:'iPhone 15 Pro',event:'SEVENTEEN TOUR',pickup:'2026-04-20',ret:'2026-04-21',pre:500,due:1500,total:2000,pay:'โอน',social:'@min_fancam',status:'wait',ts:''},
@@ -421,16 +427,14 @@ function load(){
     {id:'BM005',name:'เฟิร์น สะอาด',nick:'เฟิร์น',phone:'0823456789',idcard:'',device:'Pixel 8 Pro',event:'BTS CONCERT',pickup:'2026-04-22',ret:'2026-04-23',pre:600,due:900,total:1500,pay:'โอน',social:'',status:'wait',ts:''},
   ];
 }
-load();
-
-function saveData(){
+function load(){
   try{localStorage.setItem(SK,JSON.stringify(orders));setSave(true,'บันทึกแล้ว');}
   catch(e){setSave(false,'บันทึกไม่สำเร็จ');}
 }
 function dirty(){setSave(false,'มีการเปลี่ยนแปลง');}
 function setSave(ok,t){
   document.getElementById('stxt').textContent=t;
-  document.getElementById('sdot').setAttribute('fill',ok?'#3B6D11':'#C41E6C');
+  document.getElementById('sdot').setAttribute('fill',ok?'#111111':'#111111');
 }
 
 document.getElementById('today-lbl').textContent=new Date().toLocaleDateString('th-TH',{weekday:'long',year:'numeric',month:'long',day:'numeric'});
@@ -459,7 +463,7 @@ function renderStats(){
   var due=orders.reduce(function(a,o){return a+Number(o.due||0);},0);
   document.getElementById('stats').innerHTML=
     '<div class="stat"><div class="sl">ออร์เดอร์ทั้งหมด</div><div class="sv">'+orders.length+'</div><div class="ss">รายการ</div></div>'+
-    '<div class="stat"><div class="sl">รับ/คืนวันนี้</div><div class="sv" style="color:#f57c00">'+tP+'/'+tR+'</div><div class="ss">เครื่อง</div></div>'+
+    '<div class="stat"><div class="sl">รับ/คืนวันนี้</div><div class="sv" style="color:#555555">'+tP+'/'+tR+'</div><div class="ss">เครื่อง</div></div>'+
     '<div class="stat"><div class="sl">รับล่วงหน้าแล้ว</div><div class="sv mp" style="font-size:16px">'+fB(pre)+'</div></div>'+
     '<div class="stat"><div class="sl">ยังค้างชำระ</div><div class="sv md" style="font-size:16px">'+fB(due)+'</div></div>';
   var tp2=orders.filter(function(o){return o.pickup===today&&o.status==='wait';});
@@ -566,11 +570,11 @@ function buildR(o){
     '<div class="r-row"><label>วันรับเครื่อง</label><span>'+fD(o.pickup)+'</span></div>'+
     '<div class="r-row"><label>วันคืนเครื่อง</label><span>'+fD(o.ret)+'</span></div>'+
     '<hr class="r-divider">'+
-    '<div class="r-row"><label>ยอดล่วงหน้า</label><span style="color:#185FA5">'+fB(pre)+'</span></div>'+
-    '<div class="r-row"><label>ยอดค้างชำระ</label><span style="color:#C41E6C">'+fB(due)+'</span></div>'+
+    '<div class="r-row"><label>ยอดล่วงหน้า</label><span style="color:#111111">'+fB(pre)+'</span></div>'+
+    '<div class="r-row"><label>ยอดค้างชำระ</label><span style="color:#111111">'+fB(due)+'</span></div>'+
     '<div class="r-row"><label>วิธีชำระ</label><span>'+pay+'</span></div>'+
     '<div class="r-total"><span>รวมทั้งสิ้น</span><span>'+fB(pre+due)+'</span></div>'+
-    '<div style="text-align:center;font-size:10px;color:#aaa;margin-top:10px;padding-top:10px;border-top:1px dashed #eee">ขอบคุณที่ใช้บริการ BY MARY 💕<br>x : @mary_bymary | TikTok: @mary_bymary</div>';
+    '<div style="text-align:center;font-size:10px;color:#aaa;margin-top:10px;padding-top:10px;border-top:1px dashed #eee">ขอบคุณที่ใช้บริการ Mary bymary 💕<br>x: @mary_bymary | TikTok: @Mary_bymary<br>Line OA: marybymary | 📞 0990494822</div>';
 }
 function updateR(){var o=orders.find(function(x){return x.id===selId;});if(o)buildR(o);}
 
@@ -591,15 +595,15 @@ function doPrint(){
   var pay=document.getElementById('r-pay').value;
   var html='<!DOCTYPE html><html><head><meta charset="utf-8"><title>ใบเสร็จ '+o.id+'</title>'+
     '<style>body{font-family:system-ui,sans-serif;max-width:320px;margin:20px auto;padding:16px}'+
-    '.brand{text-align:center;font-size:22px;font-weight:700;color:#C41E6C}'+
+    '.brand{text-align:center;font-size:22px;font-weight:700;color:#111111}'+
     '.sub{text-align:center;font-size:11px;color:#aaa;margin:2px 0}'+
     '.row{display:flex;justify-content:space-between;font-size:12px;padding:4px 0;border-bottom:1px solid #f5f5f5}'+
     '.row label{color:#888}.row span{font-weight:500;text-align:right}'+
     'hr{border:none;border-top:1px dashed #ddd;margin:8px 0}'+
-    '.total{display:flex;justify-content:space-between;font-size:16px;font-weight:700;color:#C41E6C;padding:10px 0;border-top:2px solid #C41E6C;margin-top:4px}'+
+    '.total{display:flex;justify-content:space-between;font-size:16px;font-weight:700;color:#111111;padding:10px 0;border-top:2px solid #111;margin-top:4px}'+
     '.foot{text-align:center;font-size:10px;color:#aaa;margin-top:14px;padding-top:10px;border-top:1px dashed #eee}'+
     '@media print{body{margin:0}button{display:none}}</style></head><body>'+
-    '<div class="brand">BY MARY</div>'+
+    '<div class="brand">Mary bymary</div>'+
     '<div class="sub">Phone Rental for Concert &amp; Events</div>'+
     '<div class="sub">เลขที่ '+o.id+' · '+new Date().toLocaleDateString('th-TH',{year:'numeric',month:'long',day:'numeric'})+'</div>'+
     '<hr>'+
@@ -613,12 +617,12 @@ function doPrint(){
     '<div class="row"><label>วันรับ</label><span>'+fD(o.pickup)+'</span></div>'+
     '<div class="row"><label>วันคืน</label><span>'+fD(o.ret)+'</span></div>'+
     '<hr>'+
-    '<div class="row"><label>ล่วงหน้า</label><span style="color:#185FA5">'+fB(pre)+'</span></div>'+
-    '<div class="row"><label>ค้างชำระ</label><span style="color:#C41E6C">'+fB(due)+'</span></div>'+
+    '<div class="row"><label>ล่วงหน้า</label><span style="color:#111111">'+fB(pre)+'</span></div>'+
+    '<div class="row"><label>ค้างชำระ</label><span style="color:#111111">'+fB(due)+'</span></div>'+
     '<div class="row"><label>วิธีชำระ</label><span>'+pay+'</span></div>'+
     '<div class="total"><span>รวมทั้งสิ้น</span><span>'+fB(pre+due)+'</span></div>'+
-    '<div class="foot">ขอบคุณที่ใช้บริการ BY MARY 💕<br>x : @mary_bymary | TikTok: @mary_bymary</div>'+
-    '<br><button onclick="window.print()" style="width:100%;padding:10px;background:#C41E6C;color:white;border:none;border-radius:8px;font-size:14px;cursor:pointer;font-family:inherit">🖨 พิมพ์ใบเสร็จ</button>'+
+    '<div class="foot">ขอบคุณที่ใช้บริการ Mary bymary 💕<br>x: @mary_bymary | TikTok: @Mary_bymary<br>Line OA: marybymary | 📞 0990494822</div>'+
+    '<br><button onclick="window.print()" style="width:100%;padding:10px;background:#111;color:white;border:none;border-radius:8px;font-size:14px;cursor:pointer;font-family:inherit">🖨 พิมพ์ใบเสร็จ</button>'+
     '</body></html>';
   var w=window.open('','_blank');
   if(w){w.document.write(html);w.document.close();}
@@ -631,7 +635,7 @@ function renderSummary(){
   var tot=orders.reduce(function(a,o){return a+Number(o.total||0);},0);
   document.getElementById('sum-stats').innerHTML=
     '<div class="stat"><div class="sl">เครื่องทั้งหมด</div><div class="sv">'+orders.length+'</div></div>'+
-    '<div class="stat"><div class="sl">รับ/คืนวันนี้</div><div class="sv" style="color:#f57c00">'+orders.filter(function(o){return o.pickup===today;}).length+'/'+orders.filter(function(o){return o.ret===today;}).length+'</div></div>'+
+    '<div class="stat"><div class="sl">รับ/คืนวันนี้</div><div class="sv" style="color:#555555">'+orders.filter(function(o){return o.pickup===today;}).length+'/'+orders.filter(function(o){return o.ret===today;}).length+'</div></div>'+
     '<div class="stat"><div class="sl">รับล่วงหน้า</div><div class="sv mp" style="font-size:15px">'+fB(pre)+'</div></div>'+
     '<div class="stat"><div class="sl">ค้างชำระ</div><div class="sv md" style="font-size:15px">'+fB(due)+'</div></div>';
   document.getElementById('money-sum').innerHTML=
@@ -644,7 +648,7 @@ function renderSummary(){
     var p=orders.length?Math.round(c/orders.length*100):0;
     return '<div class="sr"><span class="badge '+ST[k].c+'" style="font-size:10px">'+ST[k].l+'</span>'+
       '<span style="display:flex;align-items:center;gap:8px">'+
-      '<span style="width:70px;height:4px;background:#f0f0f0;border-radius:4px;overflow:hidden;display:inline-block"><span style="width:'+p+'%;height:100%;background:#bbb;display:block"></span></span>'+
+      '<span style="width:70px;height:4px;background:#f0f0f0;border-radius:4px;overflow:hidden;display:inline-block"><span style="width:'+p+'%;height:100%;background:#888;display:block"></span></span>'+
       '<span style="font-size:12px;min-width:50px;text-align:right">'+c+' ('+p+'%)</span></span></div>';
   }).join('');
   var todays=orders.filter(function(o){return o.pickup===today||o.ret===today;});
@@ -654,8 +658,8 @@ function renderSummary(){
     return '<div class="sr">'+
       '<span style="font-weight:600">'+(o.nick||o.name.split(' ')[0])+' <span style="font-size:11px;color:#aaa;font-weight:400">— '+o.device+'</span></span>'+
       '<span style="display:flex;gap:5px;align-items:center">'+
-      (o.pickup===today?'<span style="font-size:10px;background:#fff3e0;color:#e65100;padding:2px 7px;border-radius:10px">รับ</span>':'')+
-      (o.ret===today?'<span style="font-size:10px;background:#e3f2fd;color:#1565c0;padding:2px 7px;border-radius:10px">คืน</span>':'')+
+      (o.pickup===today?'<span style="font-size:10px;background:#f0f0f0;color:#555555;padding:2px 7px;border-radius:10px">รับ</span>':'')+
+      (o.ret===today?'<span style="font-size:10px;background:#e8e8e8;color:#333333;padding:2px 7px;border-radius:10px">คืน</span>':'')+
       '<span class="md" style="font-weight:700">'+fB(o.due)+'</span></span></div>';
   }).join('');
 }
@@ -790,7 +794,7 @@ function saveOrder(){
 }
 
 var dz=document.getElementById('dz');
-dz.addEventListener('dragover',function(e){e.preventDefault();dz.style.borderColor='#C41E6C';});
+dz.addEventListener('dragover',function(e){e.preventDefault();dz.style.borderColor='#111111';});
 dz.addEventListener('dragleave',function(){dz.style.borderColor='#ddd';});
 dz.addEventListener('drop',function(e){
   e.preventDefault();dz.style.borderColor='#ddd';
